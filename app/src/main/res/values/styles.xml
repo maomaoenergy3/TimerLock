@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Transparent" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- 背景を透明に設定 -->
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <!-- 背景のキャッシュを無効化 -->
+        <item name="android:colorBackgroundCacheHint">@null</item>
+        <!-- アクティビティを半透明に設定 -->
+        <item name="android:windowIsTranslucent">true</item>
+    </style>
+
+
+</resources>
